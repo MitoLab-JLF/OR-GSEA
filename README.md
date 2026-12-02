@@ -129,13 +129,13 @@ archived software release and the associated manuscript.
 
 **Software:**
 
-Šofranko J, Huňarová N, Kolisek M. OR-GSEA: Curated
+Šofranko J, Hunarova N, Kolisek M. OR-GSEA: Curated
 family-level gene sets for human olfactory receptors.
 Version 1.0.0. Zenodo. [DOI to be added].
 
 **Associated manuscript:**
 
-Šofranko J, Huňarová N, Kolisek M. OR-GSEA: Curated
+Šofranko J, Hunarova N, Kolisek M. OR-GSEA: Curated
 family-level gene sets for human olfactory receptors.
 [Preprint citation and DOI to be added].
 
