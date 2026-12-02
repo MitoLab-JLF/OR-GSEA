@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use OR-GSEA, please cite this resource."
+type: software
+title: "OR-GSEA: Curated family-level gene sets for human olfactory receptors"
+authors:
+  - family-names: Šofranko
+    given-names: Jakub
+  - family-names: Hunarova
+    given-names: Natalia
+  - family-names: Kolisek
+    given-names: Martin
+version: 1.0.0
+repository-code: "https://github.com/MitoLab-JLF/OR-GSEA"
+license: MIT
+abstract: >
+  OR-GSEA provides curated, GSEA-compatible gene sets for human
+  olfactory receptor families based on the HORDE classification.
+  Three filtering variants are provided to accommodate different
+  approaches to pseudogene inclusion. The repository includes
+  reproducible Python workflows and example GSEA and ssGSEA analyses.
+keywords:
+  - olfactory receptors
+  - gene set enrichment analysis
+  - GSEA
+  - ssGSEA
+  - transcriptomics
+  - gene sets
