@@ -122,6 +122,23 @@ The current gene sets are based on the HORDE database version accessed in August
 Another limitation is the small size of some OR families. For example, Family 3 contains only six genes, decreasing to three after pseudogene exclusion. Several other families also contain fewer than ten genes. Such small gene sets may limit statistical power and affect the reliability of enrichment results. Users should therefore interpret enrichment findings for smaller families with caution and consider the minimum gene-set size requirements of their chosen analysis method
 
 ---
+## How to cite
+
+If you use OR-GSEA in your research, please cite the
+archived software release and the associated manuscript.
+
+**Software:**
+
+Šofranko J, Huňarová N, Kolisek M. OR-GSEA: Curated
+family-level gene sets for human olfactory receptors.
+Version 1.0.0. Zenodo. [DOI to be added].
+
+**Associated manuscript:**
+
+Šofranko J, Huňarová N, Kolisek M. OR-GSEA: Curated
+family-level gene sets for human olfactory receptors.
+[Preprint citation and DOI to be added].
+
 ## Repository structure
 
 ```text
