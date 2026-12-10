@@ -137,7 +137,7 @@ Version 1.0.0. Zenodo. [DOI to be added].
 
 Šofranko J, Hunarova N, Kolisek M. OR-GSEA: Curated
 family-level gene sets for human olfactory receptors.
-[https://doi.org/10.64898/2026.12.08.772166].
+https://doi.org/10.64898/2026.12.08.772166
 
 ## Repository structure
 
