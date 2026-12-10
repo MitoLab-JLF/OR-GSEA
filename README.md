@@ -134,7 +134,9 @@ family-level gene sets for human olfactory receptors.
 Version 1.0.0. Zenodo. https://zenodo.org/records/24933165
 
 **Associated manuscript:**
+
 Preprint:
+
 Šofranko J, Hunarova N, Kolisek M. OR-GSEA: Curated
 family-level gene sets for human olfactory receptors.
 https://doi.org/10.64898/2026.12.08.772166
